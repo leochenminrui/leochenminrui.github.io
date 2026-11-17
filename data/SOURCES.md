@@ -38,7 +38,7 @@ The Japanese department and laboratory names follow the [official Kyushu departm
 
 Publisher and Crossref metadata supply the final citations: *Behaviormetrika* 53(2):617–640; *Quantitative Imaging in Medicine and Surgery* 15(10):9238–9251; and *Formal Methods (FM 2026)*, LNCS 16556:151–169. The QIMS paper uses the published author spelling “Min-Rui Chen”. The BAT correction is a related notice rather than an additional research paper.
 
-The cyclic peptide manuscript's acceptance by *Journal of Cheminformatics* is author-confirmed; its public link remains the Research Square preprint until a journal article link is available. SOLAR and MedMimic are labelled as preprints. A revision status does not establish journal publication. Citation metrics are omitted.
+The author provided the *BMC Bioinformatics* acceptance notice for SOLAR and confirmed the cyclic peptide manuscript's acceptance by *Journal of Cheminformatics*. Both entries link to their public Research Square preprints. MedMimic is listed as a preprint. Citation metrics are omitted.
 
 ## Presentations
 
