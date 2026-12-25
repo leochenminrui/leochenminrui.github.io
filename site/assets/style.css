@@ -67,3 +67,26 @@ html[lang="ja"] .research-copy p{line-height:2}
 .award-period{color:var(--muted);margin-right:17px;white-space:nowrap}
 
 .publication .paper-summary{font-size:14px;line-height:1.85;margin-top:11px;color:var(--text)}
+
+/* Research topics link directly to the corresponding publication records. */
+.research-links{display:flex;flex-wrap:wrap;column-gap:18px;row-gap:4px;margin-top:5px;font-size:13px;font-weight:500}
+.research-links a{display:inline-flex;align-items:baseline;gap:5px}
+.research-links a::after{content:"→";font-size:.95em}
+.research-theme+.research-theme{margin-top:25px}
+.pub-year .publication:target h3 a{color:var(--hover)}
+.experience-table th{width:142px}
+.experience-table strong{font-weight:600;color:var(--strong)}
+.profile-text .role{line-height:1.45;text-wrap:balance}
+@media(max-width:560px){
+  .experience-table th{width:98px;white-space:normal}
+  .research-copy .section-heading{flex-wrap:wrap;gap:5px 12px}
+  .research-links{margin-top:7px}
+}
+@media(max-width:560px){
+  .link-list{column-gap:16px;row-gap:6px;font-size:14px}
+  .link-list>span{display:none}
+  .experience-table th{width:85px}
+  .experience-table strong{display:block}
+  .experience-table .experience-separator{display:none}
+  .profile-text .affiliation{text-wrap:pretty}
+}

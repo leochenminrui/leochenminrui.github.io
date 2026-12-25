@@ -1,16 +1,14 @@
 # Content sources
 
-Checked on 9 November 2026.
+Updated 25 December 2026.
 
-## Cyclic-peptide preprints added on 14 November 2026
+## Cyclic peptides
 
-The owner supplied three versioned ChemRxiv links and descriptions of their relationship to molecular selection under limited measurement budgets. Full titles, author order, publication year, version identifiers and preprint status were checked against Crossref's deposited metadata:
+- [CycSite](https://doi.org/10.1186/s13321-026-01315-1) appeared in *Journal of Cheminformatics* 18, 200 on 3 December 2026. The journal record supersedes the Research Square link.
+- [CIPER](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15012034) and [The Same Edit, a Different Outcome](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15012031) are preprints. The two abstracts dated 22 December 2026 report retrospective evaluations on 286 candidate pools with five equally weighted chemical groups. The first compares the fraction of first choices that reduced permeability. The second compares mean improvement left undiscovered after choosing two analogues.
+- [Predicting the Fourth Analogue](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15012172) remains in the publication archive.
 
-- [CIPER: Interpretable Permeability Predictions Guide Cyclic Peptide Editing, v2](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012034/v2), [Crossref record](https://api.crossref.org/works/10.26434/chemrxiv.15012034/v2).
-- [The Same Edit, a Different Outcome: Relational Learning for Cyclic Peptide Permeability, v2](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012031/v2), [Crossref record](https://api.crossref.org/works/10.26434/chemrxiv.15012031/v2).
-- [Predicting the Fourth Analogue: Learning Stereochemical Transfer in Cyclic-Peptide Permeability, v1](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15012172/v1), [Crossref record](https://api.crossref.org/works/10.26434/chemrxiv.15012172/v1).
-
-All three supplied versions have a posted date of 13 November 2026; that date is not treated as the first release date of the two v2 manuscripts. CIPER has six authors, including Yi Luo; the other two have five. The bilingual descriptions follow the owner's announcement and the deposited abstracts. They present the relationship between prediction accuracy and candidate selection as a research question, without claiming that lower MAE guarantees better synthesis decisions. All three remain explicitly labelled as preprints. The original seven research records are retained.
+The public ChemRxiv links point to the unversioned abstract pages. The current research profile and experience dates follow the author's academic CV. The visiting position is listed as Visiting Student.
 
 ## Profile and biography
 
@@ -29,23 +27,23 @@ The Japanese department and laboratory names follow the [official Kyushu departm
 ## Research records
 
 - [GlycoAudit](https://doi.org/10.1093/bioadv/vbag308), [code](https://github.com/leochenminrui/GlycoAudit).
-- [SOLAR preprint](https://doi.org/10.21203/rs.3.rs-11248498/v1).
-- [Cyclic peptide permeability preprint](https://doi.org/10.21203/rs.3.rs-9541490/v1), [CycSite code](https://github.com/leochenminrui/CycSite).
+- [SOLAR preprint](https://doi.org/10.21203/rs.3.rs-11248498/v1), [code](https://github.com/cliecy/SOLAR).
+- [Cyclic peptide permeability article](https://doi.org/10.1186/s13321-026-01315-1), [CycSite code](https://github.com/leochenminrui/CycSite).
 - [SAPSE-Synergy](https://doi.org/10.1007/978-3-032-26204-2_8), [code](https://github.com/leochenminrui/SAPSE-Synergy).
 - [Bandwidth adjustable Tanimoto kernel](https://doi.org/10.1007/s41237-026-00296-7), [publisher correction](https://doi.org/10.1007/s41237-026-00314-8).
 - [FUO clinical prediction models](https://doi.org/10.21037/qims-2025-690), [PubMed](https://pubmed.ncbi.nlm.nih.gov/41081142/).
 - [MedMimic](https://arxiv.org/abs/2502.04794).
 
-Publisher and Crossref metadata supply the final citations: *Behaviormetrika* 53(2):617–640; *Quantitative Imaging in Medicine and Surgery* 15(10):9238–9251; and *Formal Methods (FM 2026)*, LNCS 16556:151–169. The QIMS paper uses the published author spelling “Min-Rui Chen”. The BAT correction is a related notice rather than an additional research paper.
+Publisher and Crossref metadata confirm *Bioinformatics Advances* 6(1), vbag308, *Behaviormetrika* 53(2), 617–640, *Quantitative Imaging in Medicine and Surgery* 15(10), 9238–9251, and *Formal Methods (FM 2026)*, LNCS 16556, 151–169. The QIMS paper uses the published author spelling “Min-Rui Chen”. The BAT correction is a related notice rather than an additional research paper.
 
-The author provided the *BMC Bioinformatics* acceptance notice for SOLAR and confirmed the cyclic peptide manuscript's acceptance by *Journal of Cheminformatics*. Both entries link to their public Research Square preprints. MedMimic is listed as a preprint. Citation metrics are omitted.
+The author provided the *BMC Bioinformatics* acceptance notice for SOLAR and confirmed the oral presentation of SAPSE-Synergy at FM 2026. The accepted SOLAR manuscript identifies Minrui Chen as a co-first author. Its Research Square link is provided pending publication. MedMimic is listed as a preprint. Citation metrics are omitted.
 
 ## Presentations
 
 - [IIBMP 2025 program](https://smartconf.jp/content/entry-bioinfo2025/program_list): confirms poster PO-090, its title and presenter; the full author list comes from the author homepage.
 - [Hiroto Saigo's official Kyushu research profile](https://hyoka.ofc.kyushu-u.ac.jp/html/100021288_ja.html): confirms the IBIS 2024 poster, Japanese title, authors and November 2024 date; the English title comes from the author homepage.
 
-These two posters are listed separately from the seven research records. SAPSE-Synergy is a published conference paper, not merely a conference presentation. “IBIS 2024” identifies the 27th workshop held in 2024.
+These two posters are listed separately from the publications. SAPSE-Synergy is a published conference paper, not merely a conference presentation. “IBIS 2024” identifies the 27th workshop held in 2024.
 
 ## Talks and current research
 

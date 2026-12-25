@@ -16,6 +16,7 @@ python3 -m http.server 8000 --directory site
 Open <http://localhost:8000/ja/> or <http://localhost:8000/en/>.
 
 - `data/biography.json`: bilingual chronology, degree dates and certificate numbers.
+- `data/experience.json` lists visiting appointments and internships.
 - `data/publications.json`: papers and publication metadata.
 - `data/presentations.json`: conference and workshop presentations.
 - `data/research.json`: current research directions in Japanese and English.
