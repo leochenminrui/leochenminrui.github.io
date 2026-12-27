@@ -75,7 +75,7 @@
     "oral": true,
     "proofUrl": "https://github.com/leochenminrui/SAPSE-Synergy/blob/main/coq/theories/Soundness.v",
     "venueNoteEn": "Flagship symposium of Formal Methods Europe",
-    "venueInfoUrl": "https://www.fmeurope.org/2025/09/14/fm-2027-call-for-organizers/",
+    "venueInfoUrl": "https://conf.researchr.org/details/fm-2026/fm-2026-research-paper/6/SAPSE-Synergy-Balancing-Formal-Soundness-and-Empirical-Coverage-in-Neural-Theorem-Pr",
     "venueNoteJa": "Formal Methods Europe の旗艦シンポジウム",
     "summaryEn": "I proved in Rocq that the core transformations preserve typing and logical equivalence for well-formed, well-typed terms. We also evaluated heuristic repairs outside the scope of this proof.",
     "summaryJa": "適切に構成され型付けされた項について、基本変換が型付けと論理的同値性を保存することを Rocq で証明しました。証明の対象外となるヒューリスティックな修正についても実験で評価しました。"

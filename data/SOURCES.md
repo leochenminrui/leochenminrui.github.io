@@ -14,7 +14,7 @@ The bilingual site follows Minrui Chen’s academic CV for degrees, roles, dates
 
 - [CycSite](https://doi.org/10.1186/s13321-026-01315-1) and [code](https://github.com/leochenminrui/CycSite)
 - [Bandwidth adjustable Tanimoto kernel](https://doi.org/10.1007/s41237-026-00296-7) with its [publisher correction](https://doi.org/10.1007/s41237-026-00314-8)
-- [SAPSE-Synergy](https://doi.org/10.1007/978-3-032-26204-2_8), [code](https://github.com/leochenminrui/SAPSE-Synergy) and [Rocq proofs](https://github.com/leochenminrui/SAPSE-Synergy/blob/main/coq/theories/Soundness.v). The author confirmed the oral presentation at FM 2026. [Formal Methods Europe](https://www.fmeurope.org/2025/09/14/fm-2027-call-for-organizers/) describes FM as its flagship symposium.
+- [SAPSE-Synergy](https://doi.org/10.1007/978-3-032-26204-2_8), [code](https://github.com/leochenminrui/SAPSE-Synergy) and [Rocq proofs](https://github.com/leochenminrui/SAPSE-Synergy/blob/main/coq/theories/Soundness.v). The [FM 2026 program](https://conf.researchr.org/details/fm-2026/fm-2026-research-paper/6/SAPSE-Synergy-Balancing-Formal-Soundness-and-Empirical-Coverage-in-Neural-Theorem-Pr) lists the oral presentation. FM is the flagship symposium of Formal Methods Europe.
 - [GlycoAudit](https://doi.org/10.1093/bioadv/vbag308) and [code](https://github.com/leochenminrui/GlycoAudit)
 - [Clinical prediction models for fever of unknown origin](https://doi.org/10.21037/qims-2025-690) and [PubMed record](https://pubmed.ncbi.nlm.nih.gov/41081142/). The article uses the spelling “Min-Rui Chen”.
 
