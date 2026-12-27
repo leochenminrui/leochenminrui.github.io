@@ -1,28 +1,29 @@
 [
   {
-    "dateEn": "May–Dec 2026",
+    "dateEn": "May 2026 – Dec 2026",
     "dateJa": "2026年5月–12月",
     "placeEn": "Westlake University",
     "placeJa": "西湖大学",
-    "roleEn": "Visiting Student, Lab for Representation Learning",
-    "roleJa": "訪問学生（Visiting Student）、Lab for Representation Learning",
-    "host": "Fajie Yuan",
-    "hostUrl": "https://scholar.google.com/citations?user=yOiBwasAAAAJ&hl=en"
+    "roleEn": "Research Assistant, Representation Learning Lab",
+    "roleJa": "リサーチアシスタント（Representation Learning Lab）",
+    "advisorEn": "Fajie Yuan",
+    "advisorJa": "Fajie Yuan",
+    "advisorUrl": "https://scholar.google.com/citations?user=yOiBwasAAAAJ&hl=en"
   },
   {
     "dateEn": "Aug 2024",
     "dateJa": "2024年8月",
-    "placeEn": "Rakuten",
-    "placeJa": "楽天グループ",
-    "roleEn": "Software Engineer Intern",
-    "roleJa": "ソフトウェアエンジニア インターン"
+    "placeEn": "Rakuten Group, Inc.",
+    "placeJa": "楽天グループ株式会社",
+    "roleEn": "Software Engineering Intern, Tokyo, Japan",
+    "roleJa": "ソフトウェアエンジニア インターン（東京）"
   },
   {
     "dateEn": "Jul 2024",
     "dateJa": "2024年7月",
-    "placeEn": "Money Forward",
-    "placeJa": "マネーフォワード",
-    "roleEn": "Software Engineer Intern",
-    "roleJa": "ソフトウェアエンジニア インターン"
+    "placeEn": "Money Forward, Inc.",
+    "placeJa": "株式会社マネーフォワード",
+    "roleEn": "Software Engineering Intern, Tokyo, Japan",
+    "roleJa": "ソフトウェアエンジニア インターン（東京）"
   }
 ]

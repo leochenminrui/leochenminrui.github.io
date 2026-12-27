@@ -1,55 +1,34 @@
 # Content sources
 
-Updated 25 December 2026.
+The bilingual site follows Minrui Chen’s academic CV for degrees, roles, dates, advisors, scholarship periods, academic service, invited talks and publication status.
 
-## Cyclic peptides
+## Profile
 
-- [CycSite](https://doi.org/10.1186/s13321-026-01315-1) appeared in *Journal of Cheminformatics* 18, 200 on 3 December 2026. The journal record supersedes the Research Square link.
-- [CIPER](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15012034) and [The Same Edit, a Different Outcome](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15012031) are preprints. The two abstracts dated 22 December 2026 report retrospective evaluations on 286 candidate pools with five equally weighted chemical groups. The first compares the fraction of first choices that reduced permeability. The second compares mean improvement left undiscovered after choosing two analogues.
-- [Predicting the Fourth Analogue](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15012172) remains in the publication archive.
+- [Google Scholar](https://scholar.google.com/citations?user=_2mpWrUAAAAJ), [ORCID](https://orcid.org/0000-0002-5845-3200) and [GitHub](https://github.com/leochenminrui)
+- [Kyushu University](https://www.isee.kyushu-u.ac.jp/ist.html) and [Hiroto Saigo](https://www.i.kyushu-u.ac.jp/~saigo/)
+- [Qinglin Zhao at Macau University of Science and Technology](https://fie.must.edu.mo/id-1447/person/view/id-13166.html?locale=zh_CN)
+- [Fajie Yuan at Westlake University](https://scholar.google.com/citations?user=yOiBwasAAAAJ&hl=en)
+- [Otsuka Toshimi Scholarship Foundation](https://www.otsukafoundation.org/)
 
-The public ChemRxiv links point to the unversioned abstract pages. The current research profile and experience dates follow the author's academic CV. The visiting position is listed as Visiting Student.
+## Published papers
 
-## Profile and biography
+- [CycSite](https://doi.org/10.1186/s13321-026-01315-1) and [code](https://github.com/leochenminrui/CycSite)
+- [Bandwidth adjustable Tanimoto kernel](https://doi.org/10.1007/s41237-026-00296-7) with its [publisher correction](https://doi.org/10.1007/s41237-026-00314-8)
+- [SAPSE-Synergy](https://doi.org/10.1007/978-3-032-26204-2_8), [code](https://github.com/leochenminrui/SAPSE-Synergy) and [Rocq proofs](https://github.com/leochenminrui/SAPSE-Synergy/blob/main/coq/theories/Soundness.v). The author confirmed the oral presentation at FM 2026. [Formal Methods Europe](https://www.fmeurope.org/2025/09/14/fm-2027-call-for-organizers/) describes FM as its flagship symposium.
+- [GlycoAudit](https://doi.org/10.1093/bioadv/vbag308) and [code](https://github.com/leochenminrui/GlycoAudit)
+- [Clinical prediction models for fever of unknown origin](https://doi.org/10.21037/qims-2025-690) and [PubMed record](https://pubmed.ncbi.nlm.nih.gov/41081142/). The article uses the spelling “Min-Rui Chen”.
 
-- [Google Scholar](https://scholar.google.com/citations?user=_2mpWrUAAAAJ&hl=ja): research interests and the seven included research records.
-- [Author homepage](https://sites.google.com/view/minrui-chen/front-page): name, PhD student status, education, supervisors, contact details, awards and presentation records.
-- [GitHub profile](https://github.com/leochenminrui): account and public projects.
-- [ORCID](https://orcid.org/0000-0002-5845-3200): identity link, also confirmed in the Springer publication record.
-- Advisor Google Scholar links: [Qinglin Zhao](https://scholar.google.com/citations?user=u7SB4nEAAAAJ), confirmed by the Scholar profile search result listing Macau University of Science and Technology and a verified must.edu.mo email; [Hiroto Saigo](https://scholar.google.com/citations?user=-KdwKiMAAAAJ), confirmed by the profile listing Kyushu University and a verified inf.kyushu-u.ac.jp email.
+Journal quartiles and category ranks follow the 2026 edition of Journal Citation Reports (2025 JIF). The category appears alongside each rank. The top 10% label applies to journals ranked within the first tenth of the specified category.
 
-Graduation dates, official degree names and diploma numbers were checked against the owner's supplied degree certificates. These establish the BSc award on 30 June 2023 (22I111-0026; the third character is uppercase I), and the MPhil / 修士（学術） award on 25 March 2026 (No. 4966). The BSc certificate does not state “Hons”, so that qualifier from the former homepage is not retained. Original documents and their images are not included in this repository. Admission dates are not inferred.
+## Accepted paper
 
-The owner supplied 27 January 2001 as the date of birth and Wuhou District, Chengdu, as the birthplace, and requested their inclusion in the public biography. The Japanese note explains the connection between “Wuhou” and Zhuge Liang (Kongming); the historical title is confirmed by the [Nanyang government biography](https://www.nanyang.gov.cn/2020/07-06/295653.html).
+The author confirmed that *BMC Bioinformatics* accepted SOLAR with Minrui Chen as a co-first author. The [public manuscript](https://doi.org/10.21203/rs.3.rs-11248498/v1) and [code](https://github.com/cliecy/SOLAR) belong to the same entry.
 
-The Japanese department and laboratory names follow the [official Kyushu department page](https://www.isee.kyushu-u.ac.jp/ist.html) and [laboratory directory](https://www.isee.kyushu-u.ac.jp/laboratory_ist.html#saigo).
+## Preprints
 
-## Research records
+[CIPER](https://doi.org/10.26434/chemrxiv.15012034/v7) and [The Same Edit, a Different Outcome](https://doi.org/10.26434/chemrxiv.15012031/v7) link to version 7 on ChemRxiv. Both report retrospective results on 286 candidate pools with five equally weighted chemical groups.
 
-- [GlycoAudit](https://doi.org/10.1093/bioadv/vbag308), [code](https://github.com/leochenminrui/GlycoAudit).
-- [SOLAR preprint](https://doi.org/10.21203/rs.3.rs-11248498/v1), [code](https://github.com/cliecy/SOLAR).
-- [Cyclic peptide permeability article](https://doi.org/10.1186/s13321-026-01315-1), [CycSite code](https://github.com/leochenminrui/CycSite).
-- [SAPSE-Synergy](https://doi.org/10.1007/978-3-032-26204-2_8), [code](https://github.com/leochenminrui/SAPSE-Synergy).
-- [Bandwidth adjustable Tanimoto kernel](https://doi.org/10.1007/s41237-026-00296-7), [publisher correction](https://doi.org/10.1007/s41237-026-00314-8).
-- [FUO clinical prediction models](https://doi.org/10.21037/qims-2025-690), [PubMed](https://pubmed.ncbi.nlm.nih.gov/41081142/).
-- [MedMimic](https://arxiv.org/abs/2502.04794).
+## Invited talks
 
-Publisher and Crossref metadata confirm *Bioinformatics Advances* 6(1), vbag308, *Behaviormetrika* 53(2), 617–640, *Quantitative Imaging in Medicine and Surgery* 15(10), 9238–9251, and *Formal Methods (FM 2026)*, LNCS 16556, 151–169. The QIMS paper uses the published author spelling “Min-Rui Chen”. The BAT correction is a related notice rather than an additional research paper.
-
-The author provided the *BMC Bioinformatics* acceptance notice for SOLAR and confirmed the oral presentation of SAPSE-Synergy at FM 2026. The accepted SOLAR manuscript identifies Minrui Chen as a co-first author. Its Research Square link is provided pending publication. MedMimic is listed as a preprint. Citation metrics are omitted.
-
-## Presentations
-
-- [IIBMP 2025 program](https://smartconf.jp/content/entry-bioinfo2025/program_list): confirms poster PO-090, its title and presenter; the full author list comes from the author homepage.
-- [Hiroto Saigo's official Kyushu research profile](https://hyoka.ofc.kyushu-u.ac.jp/html/100021288_ja.html): confirms the IBIS 2024 poster, Japanese title, authors and November 2024 date; the English title comes from the author homepage.
-
-These two posters are listed separately from the publications. SAPSE-Synergy is a published conference paper, not merely a conference presentation. “IBIS 2024” identifies the 27th workshop held in 2024.
-
-## Talks and current research
-
-- [DEEP-IN Seminar](https://ithems.riken.jp/en/events/genome-language-models-from-dna-sequences-to-biological-foundation-models): confirms the talk title, speaker, 13 August 2026 date and English language.
-- [AI for Science Summer School](https://ithems.riken.jp/en/events/ai-for-science-summer-school) and [official report](https://ithems.riken.jp/en/news/ai-for-science-summer-school-2026-held-on-august-2527-2026): confirm the 25–27 August 2026 event at RIKEN Wako. Invited-speaker participation is confirmed by the owner-provided activity record; no individual talk title is assigned.
-
-The research overview was updated from the owner's current project records, covering cyclic-peptide modeling and constrained local optimization, single-cell perturbation responses and generalization, and formal verification of scientific reasoning and chemical representations. It describes ongoing research directions without reporting unpublished results.
-
-The owner confirmed receipt of the Otsuka Toshimi scholarship for April 2026 through March 2027. The foundation name follows its [official website](https://www.otsukafoundation.org/).
+- [RIKEN AI for Science Summer School program](https://sites.google.com/view/deep-in-wg/events/2026-ai4science-summer-school) and [RIKEN event page](https://ithems.riken.jp/en/events/ai-for-science-summer-school)
+- [RIKEN iTHEMS DEEP-IN Seminar on genome language models](https://ithems.riken.jp/en/events/genome-language-models-from-dna-sequences-to-biological-foundation-models)

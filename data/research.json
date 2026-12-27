@@ -1,30 +1,30 @@
 [
   {
-    "titleJa": "環状ペプチドの分子設計",
     "titleEn": "Cyclic peptide design",
-    "textJa": "同じ構造改変でも、ペプチドによって膜透過性が上がることも、下がることもあります。どの部位を変えると膜透過性がどう変わるかを予測し、その根拠となる類縁体の測定結果を示す手法を開発しています。",
-    "textEn": "The same chemical modification can increase permeability in one cyclic peptide and reduce it in another. CycSite tests how much the position of an edit matters. CIPER shows which measured analogues support or contradict a proposed change.",
-    "papers": {"peptide": "CycSite", "ciper": "CIPER"}
+    "titleJa": "環状ペプチドの分子設計",
+    "textEn": "The same chemical change can raise membrane permeability in one peptide and lower it in another. I study how the site of a change and the surrounding residues affect the outcome. CIPER traces each recommendation to measurements on related peptides.",
+    "textJa": "同じ化学修飾でも、ペプチドによって膜透過性が上がることも下がることもあります。修飾する部位や周囲の残基がその違いにどう関わるかを調べています。CIPER では、修飾の提案ごとに、根拠となる類縁体の実測値をたどれます。",
+    "papers": {"peptide": "CycSite", "ciper": "CIPER", "same-edit": "The Same Edit, a Different Outcome"}
   },
   {
-    "titleJa": "実験計画と候補分子の選択",
-    "titleEn": "Choosing the next experiment",
-    "textJa": "次に合成して測定できる類縁体が二つだけなら、どれを選ぶべきでしょうか。公表済みの測定データを使い、予測誤差の小さいモデルが、より膜透過性の高い候補を見つけるうえでも役立つかを検証しています。",
-    "textEn": "If a chemist can synthesize and test only two analogues, which pair should they choose? Using published measurements, these studies ask whether more accurate models also pick more permeable peptides.",
-    "papers": {"same-edit": "The Same Edit, a Different Outcome"}
+    "titleEn": "Kernel methods and candidate selection",
+    "titleJa": "カーネル法と候補分子の選択",
+    "textEn": "How should a model measure similarity between molecules? I developed a Tanimoto kernel with adjustable bandwidth. In peptide design, I test how much of the best available improvement a model can capture when it can recommend only two candidates.",
+    "textJa": "分子同士の類似性をどう測ればよいでしょうか。類似度の尺度を調整できるよう、タニモトカーネルに帯域幅を導入しました。ペプチド設計では、候補を二つに絞ったときに、膜透過性の改善幅が全候補の中での最大値にどれだけ近づくかを評価しています。",
+    "papers": {"bat": "Bandwidth adjustable Tanimoto kernel", "same-edit": "The Same Edit, a Different Outcome"}
   },
   {
-    "titleJa": "シングルセル解析と細胞応答予測",
-    "titleEn": "Single-cell modeling",
-    "textJa": "細胞を参照アトラスに対応付け、遺伝子の働きを抑えたり薬剤を加えたりしたときの応答を予測する研究に取り組んでいます。未知の条件での予測を改善するには、どの測定を追加するとよいかも調べています。",
-    "textEn": "SOLAR maps cells to reference atlases. Related work asks which measurements help predict the response of a new cell type to a drug or a genetic perturbation.",
-    "papers": {"solar": "SOLAR"}
+    "titleEn": "Single-cell analysis and biological data quality",
+    "titleJa": "シングルセル解析と生物データの偏り",
+    "textEn": "In SOLAR, I proposed assigning each cell type a fixed direction in the embedding space. We tested how well this preserves variation among cells of the same type. In GlycoAudit, I studied how uneven annotation affects the ranking of glycan–agent interactions.",
+    "textJa": "SOLAR では、埋め込み空間で細胞型ごとに固定した方向を割り当てる手法を提案し、同じ細胞型の中のばらつきがどれだけ保たれるかを共同で検証しました。GlycoAudit では、糖鎖ごとの注釈数の偏りが結合相手の順位付けに与える影響を調べました。",
+    "papers": {"solar": "SOLAR", "glycoaudit": "GlycoAudit"}
   },
   {
-    "titleJa": "分子設計と定理証明における形式検証",
-    "titleEn": "Formal verification in chemistry and theorem proving",
-    "textJa": "マーカッシュ構造で置換基の条件を変えたとき、どの化合物が対象から外れるかを形式的に検証しています。自動定理証明では、AI が生成した補題を変形しても意味が保たれる条件を証明支援系で確かめています。",
-    "textEn": "Markush specifications describe families of compounds by defining which substituents a scaffold permits. Formal checks identify compounds lost when those rules change. In automated theorem proving, related work checks when rewriting a machine-generated lemma preserves its meaning.",
+    "titleEn": "Formal verification and automated reasoning",
+    "titleJa": "形式検証と自動推論",
+    "textEn": "A proof assistant can accept a revised lemma even when the revision changes the claim. For SAPSE-Synergy, I proved in Rocq which core transformations preserve meaning and evaluated heuristic repairs separately on 2,000 generated lemma drafts.",
+    "textJa": "修正した補題が証明支援系で受理されても、元の主張と意味が変わっている場合があります。SAPSE-Synergy では、基本となる変換が意味を保つ条件を Rocq で証明し、ヒューリスティックな修正の効果は自動生成された2,000件の補題案で別途評価しました。",
     "papers": {"sapse": "SAPSE-Synergy"}
   }
 ]

@@ -1,12 +1,12 @@
 # Minrui Chen · 陳 民瑞
 
-Japanese and English academic homepage: **https://leochenminrui.github.io/**.
+[Japanese](https://leochenminrui.github.io/ja/) and [English](https://leochenminrui.github.io/en/) academic homepage.
 
-This site brings together current research interests, an updated biography, publications, and talks. It uses the owner's supplied avatar, a Japanese-era chronology, responsive layouts, and light/dark themes.
+The site covers research interests, publications, invited talks, education, experience, academic service and scholarships. It supports mobile layouts and light and dark themes.
 
 ## Edit and preview
 
-Only Python 3 is required; there are no third-party build dependencies.
+The build uses the Python 3 standard library.
 
 ```sh
 python3 scripts/build.py
@@ -15,22 +15,18 @@ python3 -m http.server 8000 --directory site
 
 Open <http://localhost:8000/ja/> or <http://localhost:8000/en/>.
 
-- `data/biography.json`: bilingual chronology, degree dates and certificate numbers.
-- `data/experience.json` lists visiting appointments and internships.
-- `data/publications.json`: papers and publication metadata.
-- `data/presentations.json`: conference and workshop presentations.
-- `data/research.json`: current research directions in Japanese and English.
-- `data/talks.json`: invited talks and seminars.
-- `data/SOURCES.md`: verification notes and source links.
-- `scripts/build.py`: page templates and bilingual profile text.
-- `site/assets/`: styles, accessible interactions and the owner-supplied avatar.
+- `data/biography.json` and `data/experience.json` list degrees, research roles and internships.
+- `data/publications.json` holds the records for published and accepted papers and preprints.
+- `data/research.json` connects the research overview to the publication records.
+- `data/talks.json` lists invited talks and seminars. Earlier poster records remain archived in `data/presentations.json`.
+- [Source notes](data/SOURCES.md) document authorship, status, links and venue information.
+- `scripts/build.py` renders the bilingual pages and their metadata.
+- `site/assets/` contains styles, interactive controls and the profile avatar.
 
 Rebuild after changing data or templates and commit the generated pages with the source. The website can also be served directly from `site/`.
 
 ## Publishing
 
 GitHub Pages is configured to deploy from GitHub Actions. A push to `main` builds and publishes `site/` using `.github/workflows/pages.yml`.
-
-Academic content is based on the owner's previous Google Site and Google Scholar profile, with final bibliographic details checked against publisher records. Degree dates and certificate numbers were checked against owner-provided diplomas; the original documents are not included in this repository.
 
 The design continues the restrained academic style used in the MankeiChan homepage, originally inspired by [Kairi Furui's website](https://www.yumizsui.com/en/). All website code is an original implementation.

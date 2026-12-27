@@ -16,59 +16,41 @@
     "type": "journal article",
     "status": "published",
     "volume": "18",
-    "issue": null,
+    "issue": "1",
     "pages": null,
     "articleNumber": "200",
     "codeUrl": "https://github.com/leochenminrui/CycSite",
-    "summaryEn": "Adding the position of a molecular edit modestly improved permeability prediction on a random split. It did not clearly improve the ranking of analogues within the same peptide family.",
-    "summaryJa": "改変部位の情報を加えると、ランダム分割では膜透過性の予測精度がわずかに向上しました。一方、同じペプチド系列内での類縁体の順位付けには、明確な改善が見られませんでした。"
+    "summaryEn": "Adding the edit site improved prediction on a random split. Across 48 peptide families, pairwise ranking accuracy rose in 23, fell in 23 and stayed the same in two.",
+    "summaryJa": "改変部位の情報を加えると、ランダム分割では予測精度が向上しました。48のペプチド系列で類縁体同士の順位を比較すると、正解率が上がったのは23系列、下がったのも23系列で、2系列では変わりませんでした。",
+    "jcr": {
+      "year": 2026,
+      "quartile": "Q1",
+      "category": "Computer Science, Information Systems",
+      "rank": 22,
+      "total": 266
+    }
   },
   {
-    "id": "ciper",
-    "title": "CIPER: Interpretable Permeability Predictions Guide Cyclic Peptide Editing",
+    "id": "bat",
+    "title": "Bandwidth adjustable Tanimoto kernel: a smooth alternative to the Gaussian kernel",
     "authors": [
       "Minrui Chen",
-      "Minqi Chen",
-      "Yi Luo",
-      "Guanjie Zou",
-      "Bowen Song",
+      "Atsuhiro Nishi",
       "Hiroto Saigo"
     ],
     "year": 2026,
-    "venue": "ChemRxiv",
-    "doi": "10.26434/chemrxiv.15012034",
-    "url": "https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15012034",
-    "type": "preprint",
-    "status": "preprint",
-    "summaryEn": "CIPER traces each recommendation to measured analogues. In a retrospective test on 286 candidate pools, the first choice was less permeable than the parent in 17.6% of cases with CIPER and 49.5% with random selection, giving five chemical groups equal weight.",
-    "summaryJa": "CIPER は、どの類縁体の実測値が改変の提案を支持するかを示します。既存の測定データから得た286組の候補群を五つの化学グループに分け、各グループを等しく重み付けして評価しました。最初に選んだ分子の膜透過性が親分子を下回る割合は、無作為選択で49.5%、CIPER で17.6%でした。",
-    "volume": null,
-    "issue": null,
-    "pages": null,
-    "articleNumber": null
-  },
-  {
-    "id": "same-edit",
-    "title": "The Same Edit, a Different Outcome: Relational Learning for Cyclic Peptide Permeability",
-    "authors": [
-      "Minrui Chen",
-      "Minqi Chen",
-      "Guanjie Zou",
-      "Bowen Song",
-      "Hiroto Saigo"
-    ],
-    "year": 2026,
-    "venue": "ChemRxiv",
-    "doi": "10.26434/chemrxiv.15012031",
-    "url": "https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15012031",
-    "type": "preprint",
-    "status": "preprint",
-    "summaryEn": "A Gaussian process models how an edit changes relationships between residues. In a retrospective comparison on 286 measured candidate pools, selecting two analogues in advance reduced the mean gap to the best measured outcome by 39.6% relative to a matched descriptor-only model.",
-    "summaryJa": "構造改変に伴う残基間の関係の変化をガウス過程でモデル化しました。実測済みの286組の候補群からそれぞれ二つの類縁体を事前に選ぶ評価で、最良の実測値との差は、分子記述子のみを使うモデルに比べて平均で39.6%縮まりました。",
-    "volume": null,
-    "issue": null,
-    "pages": null,
-    "articleNumber": null
+    "venue": "Behaviormetrika",
+    "doi": "10.1007/s41237-026-00296-7",
+    "url": "https://doi.org/10.1007/s41237-026-00296-7",
+    "type": "journal article",
+    "status": "published",
+    "volume": "53",
+    "issue": "2",
+    "pages": "617–640",
+    "articleNumber": null,
+    "correctionUrl": "https://doi.org/10.1007/s41237-026-00314-8",
+    "summaryEn": "I introduced a bandwidth parameter into the Tanimoto kernel and proved positive definiteness on nonzero real vectors for bandwidths greater than ½.",
+    "summaryJa": "タニモトカーネルに帯域幅を導入し、帯域幅が ½ を超えるとき、零ベクトルを除く実ベクトル上で正定値となることを証明しました。"
   },
   {
     "id": "sapse",
@@ -90,32 +72,13 @@
     "articleNumber": null,
     "series": "Lecture Notes in Computer Science",
     "codeUrl": "https://github.com/leochenminrui/SAPSE-Synergy",
-    "oral": true
-  },
-  {
-    "id": "solar",
-    "title": "SOLAR: Fixed orthogonal label anchors for single-cell reference mapping",
-    "authors": [
-      "Minqi Chen",
-      "Guanjie Zou",
-      "Minrui Chen",
-      "Hiroto Saigo",
-      "Koji Tsuda",
-      "Lunxu Liu"
-    ],
-    "year": 2026,
-    "venue": "Research Square",
-    "doi": "10.21203/rs.3.rs-11248498/v1",
-    "url": "https://doi.org/10.21203/rs.3.rs-11248498/v1",
-    "type": "preprint",
-    "status": "accepted",
-    "acceptedVenue": "BMC Bioinformatics",
-    "volume": null,
-    "issue": null,
-    "pages": null,
-    "articleNumber": null,
-    "coFirst": true,
-    "codeUrl": "https://github.com/cliecy/SOLAR"
+    "oral": true,
+    "proofUrl": "https://github.com/leochenminrui/SAPSE-Synergy/blob/main/coq/theories/Soundness.v",
+    "venueNoteEn": "Flagship symposium of Formal Methods Europe",
+    "venueInfoUrl": "https://www.fmeurope.org/2025/09/14/fm-2027-call-for-organizers/",
+    "venueNoteJa": "Formal Methods Europe の旗艦シンポジウム",
+    "summaryEn": "I proved in Rocq that the core transformations preserve typing and logical equivalence for well-formed, well-typed terms. We also evaluated heuristic repairs outside the scope of this proof.",
+    "summaryJa": "適切に構成され型付けされた項について、基本変換が型付けと論理的同値性を保存することを Rocq で証明しました。証明の対象外となるヒューリスティックな修正についても実験で評価しました。"
   },
   {
     "id": "glycoaudit",
@@ -136,50 +99,16 @@
     "issue": "1",
     "pages": null,
     "articleNumber": "vbag308",
-    "codeUrl": "https://github.com/leochenminrui/GlycoAudit"
-  },
-  {
-    "id": "bat",
-    "title": "Bandwidth adjustable Tanimoto kernel: a smooth alternative to the Gaussian kernel",
-    "authors": [
-      "Minrui Chen",
-      "Atsuhiro Nishi",
-      "Hiroto Saigo"
-    ],
-    "year": 2026,
-    "venue": "Behaviormetrika",
-    "doi": "10.1007/s41237-026-00296-7",
-    "url": "https://doi.org/10.1007/s41237-026-00296-7",
-    "type": "journal article",
-    "status": "published",
-    "volume": "53",
-    "issue": "2",
-    "pages": "617–640",
-    "articleNumber": null,
-    "correctionUrl": "https://doi.org/10.1007/s41237-026-00314-8"
-  },
-  {
-    "id": "fourth-analogue",
-    "title": "Predicting the Fourth Analogue: Learning Stereochemical Transfer in Cyclic-Peptide Permeability",
-    "authors": [
-      "Minrui Chen",
-      "Minqi Chen",
-      "Guanjie Zou",
-      "Bowen Song",
-      "Hiroto Saigo"
-    ],
-    "year": 2026,
-    "venue": "ChemRxiv",
-    "doi": "10.26434/chemrxiv.15012172",
-    "url": "https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15012172",
-    "type": "preprint",
-    "status": "preprint",
-    "summaryEn": "Testing what structural learning adds when a reference peptide and two single-edit analogues have already been measured.",
-    "summaryJa": "基準ペプチドと二つの単一改変類縁体の実測値があるとき、第四の類縁体の予測に構造学習が加える情報を検証。",
-    "volume": null,
-    "issue": null,
-    "pages": null,
-    "articleNumber": null
+    "codeUrl": "https://github.com/leochenminrui/GlycoAudit",
+    "summaryEn": "Only 44 of 173 glycans could be linked to structures by strict identifier matching. Glycans with more annotations were more likely to be retained.",
+    "summaryJa": "識別子の完全一致で構造データと対応付けられた糖鎖は173件中44件で、注釈の多い糖鎖ほど残りやすい傾向がありました。",
+    "jcr": {
+      "year": 2026,
+      "quartile": "Q2",
+      "category": "Mathematical & Computational Biology",
+      "rank": 29,
+      "total": 67
+    }
   },
   {
     "id": "qims",
@@ -200,30 +129,95 @@
     "volume": "15",
     "issue": "10",
     "pages": "9238–9251",
-    "articleNumber": null
+    "articleNumber": null,
+    "summaryEn": "In a single-center retrospective study of 456 patients, adding PET/CT features did not significantly improve the models’ AUC on internal validation.",
+    "summaryJa": "単施設の患者456人を対象とする後ろ向き研究で、PET/CT の特徴量を追加しても、内部検証でのモデルの AUC に有意な改善は見られませんでした。",
+    "jcr": {
+      "year": 2026,
+      "quartile": "Q2",
+      "category": "Radiology, Nuclear Medicine & Medical Imaging",
+      "rank": 80,
+      "total": 217
+    }
   },
   {
-    "id": "medmimic",
-    "title": "MedMimic: Physician-Inspired Multimodal Fusion for Early Diagnosis of Fever of Unknown Origin",
+    "id": "solar",
+    "title": "SOLAR: Fixed orthogonal label anchors for single-cell reference mapping",
     "authors": [
-      "Minrui Chen",
-      "Yi Zhou",
-      "Huidong Jiang",
-      "Yuhan Zhu",
-      "Guanjie Zou",
       "Minqi Chen",
-      "Rong Tian",
-      "Hiroto Saigo"
+      "Guanjie Zou",
+      "Minrui Chen",
+      "Hiroto Saigo",
+      "Koji Tsuda",
+      "Lunxu Liu"
     ],
-    "year": 2025,
-    "venue": "arXiv",
-    "doi": "10.48550/arXiv.2502.04794",
-    "url": "https://arxiv.org/abs/2502.04794",
-    "type": "preprint",
-    "status": "preprint",
+    "year": 2026,
+    "venue": "BMC Bioinformatics",
+    "doi": "10.21203/rs.3.rs-11248498/v1",
+    "url": "https://doi.org/10.21203/rs.3.rs-11248498/v1",
+    "type": "journal article",
+    "status": "accepted",
     "volume": null,
     "issue": null,
     "pages": null,
-    "articleNumber": "2502.04794"
+    "articleNumber": null,
+    "coFirst": true,
+    "codeUrl": "https://github.com/cliecy/SOLAR",
+    "summaryEn": "SOLAR assigns each cell type a fixed direction in the embedding space. We evaluated cell type annotation and the preservation of local neighborhoods across nine held-out batches of immune, lung and pancreas cells.",
+    "summaryJa": "SOLAR は、埋め込み空間で細胞型ごとに固定した方向を割り当てます。免疫系、肺、膵臓の細胞からなる未学習の9バッチで、細胞型の分類精度と近傍構造の保存度を評価しました。",
+    "jcr": {
+      "year": 2026,
+      "quartile": "Q1",
+      "category": "Mathematical & Computational Biology",
+      "rank": 9,
+      "total": 67
+    }
+  },
+  {
+    "id": "ciper",
+    "title": "CIPER: Interpretable Permeability Predictions Guide Cyclic Peptide Editing",
+    "authors": [
+      "Minrui Chen",
+      "Minqi Chen",
+      "Yi Luo",
+      "Guanjie Zou",
+      "Bowen Song",
+      "Hiroto Saigo"
+    ],
+    "year": 2026,
+    "venue": "ChemRxiv",
+    "doi": "10.26434/chemrxiv.15012034/v7",
+    "url": "https://doi.org/10.26434/chemrxiv.15012034/v7",
+    "type": "preprint",
+    "status": "preprint",
+    "summaryEn": "CIPER traces each recommendation to measured analogues. In a retrospective test on 286 candidate pools, the first choice was less permeable than the parent in 17.6% of cases with CIPER and 49.5% with random selection, giving five chemical groups equal weight.",
+    "summaryJa": "CIPER は、どの類縁体の実測値が改変の提案を支持するかを示します。既存の測定データから得た286組の候補群を五つの化学グループに分け、各グループを等しく重み付けして評価しました。最初に選んだ分子の膜透過性が親分子を下回る割合は、無作為選択で49.5%、CIPER で17.6%でした。",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "articleNumber": null
+  },
+  {
+    "id": "same-edit",
+    "title": "The Same Edit, a Different Outcome: Relational Learning for Cyclic Peptide Permeability",
+    "authors": [
+      "Minrui Chen",
+      "Minqi Chen",
+      "Guanjie Zou",
+      "Bowen Song",
+      "Hiroto Saigo"
+    ],
+    "year": 2026,
+    "venue": "ChemRxiv",
+    "doi": "10.26434/chemrxiv.15012031/v7",
+    "url": "https://doi.org/10.26434/chemrxiv.15012031/v7",
+    "type": "preprint",
+    "status": "preprint",
+    "summaryEn": "A Gaussian process models how an edit changes relationships between residues. In a retrospective comparison on 286 measured candidate pools, selecting two analogues in advance reduced the mean gap to the best measured outcome by 39.6% relative to a matched descriptor-only model.",
+    "summaryJa": "構造改変に伴う残基間の関係の変化をガウス過程でモデル化しました。実測済みの286組の候補群からそれぞれ二つの類縁体を事前に選ぶ評価で、最良の実測値との差は、分子記述子のみを使うモデルに比べて平均で39.6%縮まりました。",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "articleNumber": null
   }
 ]
